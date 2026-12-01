@@ -1,0 +1,187 @@
+WAI – Wait Less AI
+
+Privacy Policy
+
+Effective Date: December 1, 2026
+
+1. Introduction
+
+WAI – Wait Less AI ("WAI", "we", "our" or "the extension") is a Chrome browser extension designed to help users save time while waiting for AI responses on ChatGPT, Claude and Google Gemini.
+
+We respect user privacy. WAI is designed to operate locally within the user's browser and does not send prompts, AI responses, personal conversations or browsing activity to our servers.
+
+This Privacy Policy explains what information WAI processes, how it is used, where it is stored and what choices users have.
+
+2. Information WAI Processes
+
+WAI processes a limited amount of information necessary to provide its features.
+
+A. AI Tab Information
+
+When a user submits an AI prompt, WAI may locally record:
+
+The AI platform being used (ChatGPT, Claude or Gemini).
+
+The AI conversation tab's URL and page title.
+
+Browser tab and window identifiers.
+
+Task start and completion timestamps.
+
+Task status, such as generating, completed, stopped or interrupted.
+
+This information helps WAI identify the correct AI tab, switch between tabs and restore the original AI conversation when generation finishes.
+
+WAI does not collect general browsing history.
+
+B. Extension Settings
+
+WAI locally stores user preferences, including:
+
+Master ON/OFF setting.
+
+Individual AI platform ON/OFF settings.
+
+Quiet mode.
+
+Notification preferences.
+
+Automatic return preferences.
+
+Snooze settings.
+
+Activity-aware protection preferences.
+
+C. User Activity Timestamps
+
+If users enable the optional activity-aware return feature, WAI requests additional website access to detect activity on their selected working tab.
+
+WAI detects interaction events such as:
+
+Keyboard and input events.
+
+Mouse clicks and pointer movement.
+
+Touch interactions.
+
+Scrolling.
+
+WAI records timestamps of these events only. It does not record typed text, individual keystrokes, mouse coordinates, screenshots, clipboard contents or the content of the websites being used.
+
+This information is used only to determine when the user has been inactive long enough for WAI to safely return to the AI tab.
+
+3. Information WAI Does Not Collect
+
+WAI does not collect, store or transmit:
+
+AI prompts or instructions.
+
+AI-generated responses.
+
+Chat conversations or message contents.
+
+Passwords or login credentials.
+
+Payment or financial information.
+
+Personal identification information.
+
+Contact lists or personal communications.
+
+Screenshots, clipboard contents or recorded keystrokes.
+
+WAI checks relevant visible interface controls on supported AI platforms to detect when generation starts and finishes. It does not collect the user's conversation content.
+
+4. How Information Is Stored
+
+WAI uses Chrome's local extension storage to save settings and recent task history.
+
+Activity timestamps are stored using Chrome's session storage while activity-aware protection is active.
+
+Task history is limited to the 40 most recent tasks.
+
+Information is stored locally in the user's Chrome browser profile. WAI does not operate a cloud database or user account system for this information.
+
+Users can clear their task history through the WAI extension popup.
+
+5. Information Sharing and Third Parties
+
+WAI does not sell, rent, share or transfer user information to advertisers, analytics providers or other third parties.
+
+WAI does not send collected information to developer-operated servers.
+
+WAI does not include third-party advertising or analytics services.
+
+Users access ChatGPT, Claude and Gemini directly through their respective websites. These services operate independently of WAI and have their own privacy policies and data practices. WAI does not control how these services process information submitted directly by users.
+
+6. Permissions and Their Purpose
+
+WAI requests only the browser permissions necessary to operate its features.
+
+Tabs: Used to identify the AI tab and the user's previous working tab, switch between them and restore the correct browser tab and window.
+
+Storage: Used to save extension settings and local task history.
+
+Notifications: Used to optionally notify users when AI generation is complete.
+
+Alarms: Used to manage delayed tab returns, snooze timers and scheduled checks.
+
+Scripting: Used to activate a lightweight activity listener on the selected working tab when activity-aware protection is enabled.
+
+Supported AI Website Access: Used to detect prompt submission and generation status on ChatGPT, Claude and Gemini.
+
+Optional All-Websites Access: Requested only when the user explicitly enables activity-aware protection. This allows WAI to detect activity on the selected working tab, which may be any website.
+
+Users can choose not to grant optional website access. In that case, activity-aware protection will not be available.
+
+7. User Choices and Controls
+
+Users remain in control of WAI.
+
+They can:
+
+Disable WAI entirely using the master switch.
+
+Enable or disable ChatGPT, Claude and Gemini individually.
+
+Disable completion notifications.
+
+Enable or disable activity-aware protection.
+
+Decline optional all-websites access.
+
+Enable quiet mode or snooze automatic switching.
+
+Cancel an automatic return.
+
+Clear their local task history.
+
+Uninstall the extension at any time.
+
+8. Data Security
+
+WAI is designed to minimize data processing and keep its operational information within the user's browser.
+
+No user prompts, AI responses or activity records are transmitted to WAI-operated servers.
+
+Users should also protect their devices and Chrome browser profiles with appropriate security measures.
+
+9. Children's Privacy
+
+WAI is a general productivity extension and is not specifically directed toward children. WAI does not knowingly collect personal information from children.
+
+10. Changes to This Privacy Policy
+
+We may update this Privacy Policy when WAI introduces new features, changes its permissions or modifies its data-handling practices.
+
+Any updated version will be published at the same Privacy Policy URL. The effective date will be updated when changes are made.
+
+Users are encouraged to review this policy periodically.
+
+11. Contact Information
+
+For questions, concerns or privacy-related requests regarding WAI – Wait Less AI, contact:
+
+Developer: WAI – Wait Less AI
+
+Support Email: Flick.tabswitch@gmail.com
